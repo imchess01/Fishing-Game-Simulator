@@ -5,6 +5,8 @@ Reach is an AI powered social accountability application designed to help users 
 
 Users can interact with the system through both traditional input and voice based input, which is processed using speech to text services. Reach also integrates AI services to generate goal suggestions and refinements, making goals more actionable. Additionally, the platform supports social accountability by allowing users to share progress with peers.
 
+This project was chosen because it is an ongoing mobile app MDE project that involves integrating both front and backend architecture towards creating a fully functional app that demonstrates concepts learned through CS related coursework.
+
 ## Architecture Diagrams
 
 ### Diagram 1: System Context Diagram
